@@ -2,7 +2,8 @@
 # Healthmate
 
 Healthmate is a modern React-based health management platform designed to help patients and doctors manage appointments, analyze health data, upload medical documents, and stay informed with notifications. The app features a clean UI and interactive dashboards for both patients and healthcare providers.
-
+##  Live Demo
+ [https://healthmatea.netlify.app/](https://healthmatea.netlify.app/)
 ## Features
 
 - **Patient Dashboard**: View personal health information, current vitals, upcoming appointments, and medications. Quick actions for scheduling appointments, viewing records, and updating profile.
